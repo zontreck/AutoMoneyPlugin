@@ -80,9 +80,9 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'io.papermc.paper:paper-api:1.21.8-R0.1-SNAPSHOT'
+    compileOnly 'io.papermc.paper:paper-api:26.1.2.build.67-stable'
     implementation 'io.papermc:paperlib:1.0.8'
-    testImplementation 'io.papermc.paper:paper-api:1.21.8-R0.1-SNAPSHOT'
+    testImplementation 'io.papermc.paper:paper-api:26.1.2.build.67-stable'
 
     compileOnly "net.milkbowl.vault:VaultUnlockedAPI:${vaultVersion}"
 }
