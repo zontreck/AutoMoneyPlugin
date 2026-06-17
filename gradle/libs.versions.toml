@@ -3,7 +3,7 @@
 
 [versions]
 net-milkbowl-vault-vaultapi = "1.7"
-org-bstats-bstats-bukkit = "3.1.0"
+org-bstats-bstats-bukkit = "3.2.1"
 org-bukkit-bukkit = "1.21.8-R0.1-SNAPSHOT"
 
 [libraries]
